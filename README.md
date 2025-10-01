@@ -3,7 +3,7 @@
 [<img align="left" alt="Scholar" width="22px" src="https://cdn.simpleicons.org/googlescholar" />](https://scholar.google.com/citations?user=RYcjZTAAAAAJ&hl=en)
 <br/>
 
-My name is Anastasia and I am interested in mechanistic interpretability of LLM componenets. Another interest is building robust detectors of AI-generated content and investigating fundamental difference between human-written and LLM-generated texts.
+My name is Anastasia and I am interested in mechanistic interpretability and explainability of LLM componenets. Another interest for me is building robust detectors of AI-generated content and investigating fundamental difference between human-written and LLM-generated texts.
 
 
 
