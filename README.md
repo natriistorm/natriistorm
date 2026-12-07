@@ -3,7 +3,7 @@
 [<img align="left" alt="Scholar" width="22px" src="https://cdn.simpleicons.org/googlescholar" />](https://scholar.google.com/citations?user=RYcjZTAAAAAJ&hl=en)
 <br/>
 
-My name is Anastasia and I am interested in how we can use LLMs for science (peer reviewing, text quality assessment) and what makes AI text different from human-written one. I am currently a Master Student in Graz University of Technology.
+My name is Anastasia and I am interested in how we can use LLMs for science (peer reviewing, text quality assessment) and what fundamentally makes AI text different from human-written one. I am currently a Master Student in Graz University of Technology.
 
 
 
