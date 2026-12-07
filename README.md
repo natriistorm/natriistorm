@@ -3,12 +3,12 @@
 [<img align="left" alt="Scholar" width="22px" src="https://cdn.simpleicons.org/googlescholar" />](https://scholar.google.com/citations?user=RYcjZTAAAAAJ&hl=en)
 <br/>
 
-My name is Anastasia and I am interested in mechanistic interpretability and explainability of LLM componenets. Another interest for me is building robust detectors of AI-generated content and investigating fundamental difference between human-written and LLM-generated texts.
+My name is Anastasia and I am interested in how we can use LLMs for science (peer reviewing, text quality assessment) and what makes AI text different from human-written one. I am currently a Master Student in Graz University of Technology.
 
 
 
 **📝 My publications and preprints**
 - [Are AI Detectors Good Enough? A Survey on Quality of Datasets With Machine-Generated Texts](https://arxiv.org/pdf/2410.14677)
 - [Listening to the Wise Few: Select-and-Copy Attention Heads for Multiple-Choice QA](https://arxiv.org/pdf/2410.02343)
-- [Quantifying Logical Consistency in Transformers via Query-Key Alignment](https://arxiv.org/pdf/2502.17017)
-- [Leveraging Transfer Learning for Detecting Boundaries of Machine-Generated Texts](https://arxiv.org/pdf/2405.10629)
+- [Measuring artifact reliance in machine-generated text detectors](https://aclanthology.org/2026.docinsights-1.13.pdf)
+- [AI-Generated Content Should Be Evaluated by Its Substance, Not Its Source](https://openreview.net/pdf?id=jXobTKM5f0)
